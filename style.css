@@ -5,7 +5,7 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    color: #ffff;
+    color: #ffffff;
     font-weight: 400;
     font-size: 16px;
 }
@@ -18,9 +18,18 @@ img {
     max-width: 100%;
 }
 
-.wrapper {
-    background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(26, 14, 1, 1) 100%);
+/* .wrapper {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgb(3, 28, 105) 100%);
     width: 100%;
+} */
+
+.wrapper {
+    min-height: 100vh;
+    background: url("images/photo_2026-02-24 10.47.24.jpeg") no-repeat center center;
+    background-position: center 20%;
+    background-size: cover;
+    top: -200px;
+    
 }
 
 .container {
@@ -130,10 +139,3 @@ header nav ul li.btn a:hover {
 
 }
 
-.hero img {
-    position: absolute;
-    top: -200px;
-    right: 0;
-    max-width: 50%;
-
-}
